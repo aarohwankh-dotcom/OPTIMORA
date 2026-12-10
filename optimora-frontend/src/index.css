@@ -1,0 +1,134 @@
+:root {
+  --canvas-grad: linear-gradient(135deg, #e5e2f7 0%, #f4f5fa 48%, #fbeee8 100%);
+  --shell-bg: rgba(255, 255, 255, 0.88);
+  --card-white: #ffffff;
+  --card-periwinkle: #dcdefe;
+  --card-sky: #d5eefc;
+  --card-mint: #dcf7d5;
+  --card-cream: #f5f1ea;
+  --ink-primary: #111827;
+  --ink-secondary: #64748b;
+  --ink-muted: #94a3b8;
+  --border-soft: rgba(15, 23, 42, 0.08);
+  --shadow-shell: 0 24px 64px rgba(30, 41, 59, 0.08);
+  --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--canvas-grad);
+  background-attachment: fixed;
+  color: var(--ink-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+  padding: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.app-shell {
+  max-width: 1380px;
+  margin: 0 auto;
+  background: var(--shell-bg);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 28px;
+  box-shadow: var(--shadow-shell);
+  padding: 20px 24px 26px;
+}
+
+.bento-card {
+  background: var(--card-white);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  box-shadow: var(--shadow-card);
+  padding: 18px;
+}
+
+.dark-pill-btn {
+  background: #111827;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-size: 12.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.dark-pill-btn:hover:not(:disabled) {
+  background: #1f2937;
+}
+
+.dark-pill-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.soft-pill-btn {
+  background: #f1f5f9;
+  color: #111827;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.soft-pill-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.shell-grid {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.shell-grid.presentation {
+  grid-template-columns: 1fr;
+}
+
+@media (max-width: 960px) {
+  body {
+    padding: 8px;
+  }
+  .app-shell {
+    padding: 14px;
+    border-radius: 20px;
+  }
+  .shell-grid {
+    grid-template-columns: 1fr;
+  }
+  .left-rail {
+    display: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 999px;
+}

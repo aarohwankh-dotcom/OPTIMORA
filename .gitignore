@@ -1,0 +1,17 @@
+# macOS & IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Java build output
+optimora-backend/out/
+*.class
+
+# Node / Vite build output
+optimora-frontend/node_modules/
+optimora-frontend/dist/
+npm-debug.log*
+
+# Submission zip archives (keep docs/ and source tracked cleanly)
+dsa-submission/*.zip
