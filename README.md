@@ -3,7 +3,9 @@
 **Case Study #172: Knapsack Planning with Resource Limits**  
 **Course:** B.Tech Computer Science and Engineering (Batch 2025–2029, Semester III) — Data Structures and Algorithms II  
 **Institution:** ITM Skills University, Kharghar (School of Future Tech)  
-**Student:** Aaroh Wankhade (`150096726175`)
+**Student:** Aaroh Wankhade (`150096726175`)  
+**Live App (Render):** https://optimora-wqtd.onrender.com/  
+**Backend Health API:** https://optimora-wqtd.onrender.com/api/health
 
 ---
 
