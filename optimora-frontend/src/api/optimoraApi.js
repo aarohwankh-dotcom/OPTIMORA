@@ -1,4 +1,8 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080/api';
+const API_BASE =
+  import.meta.env.VITE_API_BASE_URL ||
+  (typeof window !== 'undefined' && window.location.port !== '5174'
+    ? '/api'
+    : 'http://localhost:8080/api');
 
 async function request(path, options = {}) {
   const res = await fetch(`${API_BASE}${path}`, {
